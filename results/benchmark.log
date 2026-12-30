@@ -1,0 +1,226 @@
+[HSP] blocksworld/p01: ok   t=0.1s len=6
+[SAT] blocksworld/p01: ok   t=0.16s len=6
+[HSP] blocksworld/p02: ok   t=0.09s len=10
+[SAT] blocksworld/p02: ok   t=0.21s len=12
+[HSP] blocksworld/p03: ok   t=0.09s len=6
+[SAT] blocksworld/p03: ok   t=0.15s len=6
+[HSP] blocksworld/p04: ok   t=0.11s len=12
+[SAT] blocksworld/p04: ok   t=0.43s len=16
+[HSP] blocksworld/p05: ok   t=0.11s len=10
+[SAT] blocksworld/p05: ok   t=0.29s len=10
+[HSP] blocksworld/p06: ok   t=0.08s len=16
+[SAT] blocksworld/p06: ok   t=0.42s len=16
+[HSP] blocksworld/p07: ok   t=0.13s len=12
+[SAT] blocksworld/p07: ok   t=0.26s len=16
+[HSP] blocksworld/p08: ok   t=0.17s len=10
+[SAT] blocksworld/p08: ok   t=0.42s len=16
+[HSP] blocksworld/p09: ok   t=0.23s len=20
+[SAT] blocksworld/p09: ok   t=1.31s len=26
+[HSP] blocksworld/p10: ok   t=0.21s len=20
+[HSP] blocksworld/p11: ok   t=0.55s len=22
+[SAT] blocksworld/p10: ok   t=4.78s len=28
+[HSP] blocksworld/p12: ok   t=0.28s len=20
+[HSP] blocksworld/p13: ok   t=0.24s len=18
+[HSP] blocksworld/p14: ok   t=0.4s len=20
+[SAT] blocksworld/p11: ok   t=7.88s len=30
+[HSP] blocksworld/p15: ok   t=0.25s len=16
+[SAT] blocksworld/p12: ok   t=6.01s len=30
+[HSP] blocksworld/p16: ok   t=2.78s len=30
+[SAT] blocksworld/p13: ok   t=2.49s len=30
+[HSP] blocksworld/p17: ok   t=0.43s len=28
+[HSP] blocksworld/p18: ok   t=0.54s len=26
+[SAT] blocksworld/p14: ok   t=15.03s len=30
+[SAT] blocksworld/p15: ok   t=1.86s len=16
+[SAT] blocksworld/p16: FAIL
+[HSP] blocksworld/p19: FAIL
+[HSP] blocksworld/p20: ok   t=13.91s len=32
+[SAT] blocksworld/p17: FAIL
+[SAT] blocksworld/p18: ok   t=36.9s len=30
+[HSP] blocksworld/p21: FAIL
+[SAT] blocksworld/p19: FAIL
+[HSP] blocksworld/p22: ok   t=14.2s len=32
+[HSP] blocksworld/p23: ok   t=10.54s len=30
+[SAT] blocksworld/p20: FAIL
+[HSP] blocksworld/p24: ok   t=14.14s len=34
+[SAT] blocksworld/p21: FAIL
+[SAT] blocksworld/p22: skip
+[SAT] blocksworld/p23: skip
+[SAT] blocksworld/p24: skip
+[SAT] blocksworld/p25: skip
+[SAT] blocksworld/p26: skip
+[SAT] blocksworld/p27: skip
+[SAT] blocksworld/p28: skip
+[SAT] blocksworld/p29: skip
+[SAT] blocksworld/p30: skip
+[SAT] blocksworld/p31: skip
+[SAT] blocksworld/p32: skip
+[SAT] blocksworld/p33: skip
+[SAT] blocksworld/p34: skip
+[SAT] blocksworld/p35: skip
+[HSP] depots/p01: ok   t=0.16s len=10
+[HSP] blocksworld/p25: ok   t=16.16s len=34
+[HSP] depots/p02: ok   t=0.28s len=15
+[HSP] depots/p03: ok   t=1.99s len=29
+[HSP] blocksworld/p26: ok   t=3.88s len=34
+[HSP] depots/p04: ok   t=6.18s len=30
+[HSP] blocksworld/p27: FAIL
+[HSP] depots/p05: FAIL
+[HSP] blocksworld/p28: FAIL
+[HSP] depots/p06: FAIL
+[HSP] depots/p07: ok   t=0.93s len=21
+[HSP] blocksworld/p29: FAIL
+[HSP] blocksworld/p30: skip
+[HSP] blocksworld/p31: skip
+[HSP] blocksworld/p32: skip
+[HSP] blocksworld/p33: skip
+[HSP] blocksworld/p34: skip
+[HSP] blocksworld/p35: skip
+[SAT] depots/p01: ok   t=0.29s len=13
+[SAT] depots/p02: ok   t=2.83s len=16
+[HSP] depots/p08: FAIL
+[SAT] depots/p03: FAIL
+[HSP] depots/p09: FAIL
+[HSP] depots/p10: ok   t=2.66s len=25
+[SAT] depots/p04: FAIL
+[HSP] depots/p11: FAIL
+[SAT] depots/p05: FAIL
+[SAT] depots/p06: skip
+[SAT] depots/p07: skip
+[SAT] depots/p08: skip
+[SAT] depots/p09: skip
+[SAT] depots/p10: skip
+[SAT] depots/p11: skip
+[SAT] depots/p12: skip
+[SAT] depots/p13: skip
+[SAT] depots/p14: skip
+[SAT] depots/p15: skip
+[SAT] depots/p16: skip
+[SAT] depots/p17: skip
+[SAT] depots/p18: skip
+[SAT] depots/p19: skip
+[SAT] depots/p20: skip
+[SAT] depots/p21: skip
+[SAT] depots/p22: skip
+[HSP] gripper/p01: ok   t=0.08s len=11
+[HSP] gripper/p02: ok   t=0.19s len=17
+[HSP] gripper/p03: ok   t=0.42s len=23
+[HSP] gripper/p04: ok   t=2.14s len=29
+[HSP] depots/p12: FAIL
+[HSP] depots/p13: ok   t=1.74s len=25
+[HSP] gripper/p05: ok   t=7.23s len=35
+[HSP] depots/p14: FAIL
+[HSP] gripper/p06: FAIL
+[HSP] depots/p15: FAIL
+[HSP] depots/p16: ok   t=7.43s len=25
+[HSP] gripper/p07: FAIL
+[HSP] depots/p17: ok   t=26.5s len=24
+[HSP] gripper/p08: FAIL
+[HSP] gripper/p09: skip
+[HSP] gripper/p10: skip
+[HSP] gripper/p11: skip
+[HSP] gripper/p12: skip
+[HSP] gripper/p13: skip
+[HSP] gripper/p14: skip
+[HSP] gripper/p15: skip
+[HSP] gripper/p16: skip
+[HSP] gripper/p17: skip
+[HSP] gripper/p18: skip
+[HSP] gripper/p19: skip
+[HSP] gripper/p20: skip
+[HSP] depots/p18: FAIL
+[SAT] gripper/p01: ok   t=0.52s len=15
+[SAT] gripper/p02: ok   t=19.23s len=29
+[SAT] gripper/p03: ok   t=30.38s len=29
+[HSP] depots/p19: FAIL
+[SAT] gripper/p04: FAIL
+[HSP] depots/p20: FAIL
+[HSP] depots/p21: skip
+[HSP] depots/p22: skip
+[HSP] logistics/p01: ok   t=0.18s len=20
+[HSP] logistics/p02: ok   t=0.31s len=19
+[HSP] logistics/p03: ok   t=0.17s len=15
+[HSP] logistics/p04: ok   t=0.37s len=27
+[HSP] logistics/p05: ok   t=0.29s len=17
+[HSP] logistics/p06: ok   t=0.13s len=8
+[HSP] logistics/p07: ok   t=0.82s len=26
+[SAT] gripper/p05: FAIL
+[HSP] logistics/p08: ok   t=0.18s len=14
+[HSP] logistics/p09: ok   t=0.42s len=25
+[HSP] logistics/p10: ok   t=0.24s len=24
+[HSP] logistics/p11: ok   t=2.89s len=36
+[SAT] gripper/p06: FAIL
+[SAT] gripper/p07: skip
+[SAT] gripper/p08: skip
+[SAT] gripper/p09: skip
+[SAT] gripper/p10: skip
+[SAT] gripper/p11: skip
+[SAT] gripper/p12: skip
+[SAT] gripper/p13: skip
+[SAT] gripper/p14: skip
+[SAT] gripper/p15: skip
+[SAT] gripper/p16: skip
+[SAT] gripper/p17: skip
+[SAT] gripper/p18: skip
+[SAT] gripper/p19: skip
+[SAT] gripper/p20: skip
+[SAT] logistics/p01: ok   t=0.99s len=31
+[SAT] logistics/p02: ok   t=1.8s len=29
+[SAT] logistics/p03: ok   t=0.45s len=16
+[SAT] logistics/p04: ok   t=0.92s len=32
+[SAT] logistics/p05: ok   t=1.85s len=29
+[SAT] logistics/p06: ok   t=0.23s len=8
+[SAT] logistics/p07: ok   t=1.74s len=31
+[SAT] logistics/p08: ok   t=0.36s len=16
+[SAT] logistics/p09: ok   t=1.76s len=32
+[SAT] logistics/p10: ok   t=1.14s len=31
+[HSP] logistics/p12: FAIL
+[HSP] logistics/p13: ok   t=2.54s len=31
+[HSP] logistics/p14: ok   t=10.29s len=44
+[HSP] logistics/p15: ok   t=2.98s len=36
+[SAT] logistics/p11: FAIL
+[HSP] logistics/p16: ok   t=1.95s len=30
+[SAT] logistics/p12: FAIL
+[HSP] logistics/p17: FAIL
+[SAT] logistics/p13: FAIL
+[SAT] logistics/p14: skip
+[SAT] logistics/p15: skip
+[SAT] logistics/p16: skip
+[SAT] logistics/p17: skip
+[SAT] logistics/p18: skip
+[SAT] logistics/p19: skip
+[SAT] logistics/p20: skip
+[SAT] logistics/p21: skip
+[SAT] logistics/p22: skip
+[SAT] logistics/p23: skip
+[SAT] logistics/p24: skip
+[SAT] logistics/p25: skip
+[SAT] logistics/p26: skip
+[SAT] logistics/p27: skip
+[SAT] logistics/p28: skip
+[HSP] logistics/p18: FAIL
+[HSP] logistics/p19: FAIL
+[HSP] logistics/p20: skip
+[HSP] logistics/p21: skip
+[HSP] logistics/p22: skip
+[HSP] logistics/p23: skip
+[HSP] logistics/p24: skip
+[HSP] logistics/p25: skip
+[HSP] logistics/p26: skip
+[HSP] logistics/p27: skip
+[HSP] logistics/p28: skip
+Results written to results/results.csv
+13 skipped runs to execute
+[SAT] blocksworld/p23: FAIL
+[SAT] blocksworld/p22: FAIL
+[SAT] blocksworld/p25: FAIL
+[SAT] blocksworld/p24: FAIL
+[SAT] blocksworld/p26: FAIL
+[SAT] depots/p07: FAIL
+[SAT] depots/p10: FAIL
+[SAT] depots/p13: FAIL
+[SAT] depots/p17: FAIL
+[SAT] depots/p16: FAIL
+[SAT] logistics/p14: FAIL
+[SAT] logistics/p16: ok   t=17.33s len=32
+[SAT] logistics/p15: FAIL
+Results updated in results/results.csv

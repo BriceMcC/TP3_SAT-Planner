@@ -10,3 +10,9 @@ classes/*
 .idea/
 *.iml
 .DS_Store
+
+# Python
+__pycache__/
+rapport/*.aux
+rapport/*.log
+rapport/*.out
